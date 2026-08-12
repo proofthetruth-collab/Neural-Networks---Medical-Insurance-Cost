@@ -1,0 +1,39 @@
+Project Overview
+The notebook covers:
+
+Loading the insurance dataset from a remote CSV source
+Inspecting data quality and verifying there are no missing values
+Encoding categorical variables with one-hot encoding
+Scaling numerical features and the target insurance charge values
+Building a deep neural network with Batch Normalization and Dropout
+Training the model using early stopping
+Evaluating performance with mean absolute error (MAE)
+Visualizing training progress and predictions vs. actual values
+
+Dataset
+The dataset includes:
+
+age
+sex
+bmi
+children
+smoker
+region
+charges (target)
+Key Features
+Uses MinMax scaling for both features and target values
+Applies one-hot encoding for categorical inputs
+Leverages a regularized Keras regression model
+Tracks and plots training vs. validation loss and MAE
+Converts predictions back to real insurance dollar amounts
+Requirements
+
+Install the required packages with:
+
+Usage
+Open Neural Networks.ipynb in Jupyter Notebook or JupyterLab and run the cells in order.
+
+Notes
+Scaling the target variable improves training stability for regression on insurance costs.
+The notebook reports performance in both scaled metrics and actual dollar MAE.
+The model is designed to illustrate practical neural network regression on a real-world dataset.
